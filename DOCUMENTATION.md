@@ -1067,24 +1067,3 @@ describe('Skill Exchange Flow', () => {
 
 ---
 
-## 📞 Support & Maintenance
-
-### Issue Tracking
-- **Bug Reports**: GitHub Issues
-- **Feature Requests**: Product roadmap
-- **Security Issues**: Private disclosure
-
-### Maintenance Schedule
-- **Daily**: Monitor system health
-- **Weekly**: Database optimization
-- **Monthly**: Security updates
-- **Quarterly**: Feature releases
-
-### Contact Information
-- **Technical Lead**: [email@example.com]
-- **Project Manager**: [pm@example.com]
-- **Support Team**: [support@skillswap.com]
-
----
-
-*This documentation is maintained by the AamMunde team for the Odoo Hackathon 2025 SkillSwap project.*
